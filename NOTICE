@@ -1,0 +1,17 @@
+توقيع (Taqee)
+=============
+
+هذا التطبيق مبني على مكتبة مفتوحة المصدر:
+
+  signature_pad
+  الإصدار: 5.1.10
+  المؤلف: Szymon Nowak
+  الترخيص: MIT
+  المصدر: https://github.com/szimek/signature_pad
+  الملف المستخدم: dist/signature_pad.umd.js
+  sha256 للملف: e44b02eedc99ccee8ca544133fb96a0c4fb9e809323dbdff3039b05cdbca7c08
+
+الملف مشيَّر كما هو بدون أي تعديل.
+الواجهة (HTML/CSS/JS الخاص بالتطبيق) أصلية وكتبت لهذا المشروع.
+
+نص ترخيص MIT الكامل موجود في ملف LICENSE في نفس المجلد.
